@@ -1,9 +1,2 @@
-Welkom bij mijn wiki over het vak IT Landscapes!  
-Hierin zal meer info gegeven worden over de leerstof van het vak. Aan de hand van foto's en screenshots zal alles verder duidelijk gemaakt worden. Dit is belangrijk omdat we het in deze wiki niet alleen gaan hebben over de theorie maar ook over de installaties en wat praktische toepassingen.  
-Waar gaat het hier exact over gaan? Hieronder kan je een kleine inhoudstafel zien met alle thema's en subthema's van de wiki.
-* **Docker**  
- -Inleiding tot docker  
- -Installatie instructies  
- -Basiscommando's  
- -Dockerfile  
- -Docker Compose  
+### DOCKER ###  
+In het eerste deel van deze wiki gaan we het hebben over docker. Docker is een programma dat veel terug komt binnen het vak IT Landscapes. Je kan er namelijk ook veel mee doen. We gaan dit dan ook doorheen deze wiki nog veel gebruiken. Daarom is het belangrijk dat we deze wiki beginnen met een goeie basis te leggen van Docker.  
