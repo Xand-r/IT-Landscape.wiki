@@ -10,3 +10,7 @@ Voor we beginnen over de toepassingen en functies van docker gaan we eerst zien 
 Voor Docker bestond waren er een aantal problemen die regelmatig voor kwamen binnen de omgeving van softwareontwikkeling. Mensen zaten bijvoorbeeld vaak met het probleem dat applicaties waar ze aan bezig waren werkte op hun machine maar niet op de server of andere machines. Om dit op te lossen zijn ze dan gebruik beginnen maken van Virtual Machines maar die waren zwaar en traag. In 2013 is dan Docker gepubliceerd door het bedrijf dotCloud dat zich later dan hernoemt heeft naar Docker Inc. Dit programma maakte gebruik van lightweight containers dat veel problemen binnen het software development oploste.
 
 ## Installatie-instructies ##  
+Om Docker te gebruik gaan we het natuurlijk moeten installeren. In dit segment gaan we stap voor stap over het installatie proces gaan aan de hand van wat screenshots om het duidelijk te maken.  
+Stap 1). Ga naar de volgende link: https://www.docker.com/products/docker-desktop/ en hover over de knop "Download Docker Desktop" waarna je gelang van je systeem een van de zichtbare opties gaat selecteren. Voor windows word de AMD64 versie aangeraden wegens dit een stabiele optie is in vergelijking tot de andere optie.  
+Nu gaat er een .exe gedownload worden.  
+Stap 2) 
