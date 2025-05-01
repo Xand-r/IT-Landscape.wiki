@@ -11,6 +11,8 @@ Voor Docker bestond waren er een aantal problemen die regelmatig voor kwamen bin
 
 ## Installatie-instructies ##  
 Om Docker te gebruik gaan we het natuurlijk moeten installeren. In dit segment gaan we stap voor stap over het installatie proces gaan aan de hand van wat screenshots om het duidelijk te maken.  
+  
 Stap 1). Ga naar de volgende link: https://www.docker.com/products/docker-desktop/ en hover over de knop "Download Docker Desktop" waarna je gelang van je systeem een van de zichtbare opties gaat selecteren. Voor windows word de AMD64 versie aangeraden wegens dit een stabiele optie is in vergelijking tot de andere optie.  
 Nu gaat er een .exe gedownload worden.  
+  
 Stap 2) 
