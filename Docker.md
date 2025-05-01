@@ -24,8 +24,8 @@ Stap 3) Voor de 3de stap is het gewoon de wizard volgende. Hierbij gaat het voor
 Zodra de wizard klaar is met alles te installeren en unpacken is het eigenlijk klaar. Je mag dan gewoon op "Close" drukken en Docker is klaar om te gaan.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/aa943316-6212-4e3f-a0b2-1f3b43045ca0" width="600">
-<img src="https://github.com/user-attachments/assets/9c38b920-c447-4155-a55a-a53db6eadfb3" width="600">
+<img src="https://github.com/user-attachments/assets/aa943316-6212-4e3f-a0b2-1f3b43045ca0" width="500">
+<img src="https://github.com/user-attachments/assets/9c38b920-c447-4155-a55a-a53db6eadfb3" width="500">
 </p>  
 
 Voor we verder gaan met de wiki mag je eerst Docker eens voor het eerst opstarten. Bij het opstarten gaat er eerst een schermpje komen waar je wat dingen moet accepteren.
