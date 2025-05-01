@@ -15,4 +15,17 @@ Om Docker te gebruik gaan we het natuurlijk moeten installeren. In dit segment g
 Stap 1). Ga naar de volgende link: https://www.docker.com/products/docker-desktop/ en hover over de knop "Download Docker Desktop" waarna je gelang van je systeem een van de zichtbare opties gaat selecteren. Voor windows word de AMD64 versie aangeraden wegens dit een stabiele optie is in vergelijking tot de andere optie.  
 Nu gaat er een .exe gedownload worden.  
   
-Stap 2) 
+Stap 2) Nu mag je de file die je net gedownload hebt uitvoeren. Windows gaat je hierbij een permissie melding geven. Hier klik je gewoon op "Yes". Hierna zal de install wizard openen. Hier gaan we verder naar stap 3.  
+
+<p align="center"><img src="https://github.com/user-attachments/assets/85888608-e4fd-4240-b16b-4bb2430446f8" width="600"></p>
+<p align="center">Docker Wizard</p>
+  
+Stap 3) Voor de 3de stap is het gewoon de wizard volgende. Hierbij gaat het vooral op "next" klikken zijn. Op het eerste scherm dat je ook hierboven in de screenshot kan zien mag alles laten staan hoe het is. Moest je liever geen icoontje op je desktop krijgen kan je altijd de laatste optie uitvinken. Na je dan op ok geklikt hebt gaat de wizard alles beginnen installeren voor jou.  
+Zodra de wizard klaar is met alles te installeren en unpacken is het eigenlijk klaar. Je mag dan gewoon op "Close" drukken en Docker is klaar om te gaan.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/aa943316-6212-4e3f-a0b2-1f3b43045ca0" width="600">
+<img src="https://github.com/user-attachments/assets/9c38b920-c447-4155-a55a-a53db6eadfb3" width="600">
+</p>  
+
+Voor we verder gaan met de wiki mag je eerst Docker eens voor het eerst opstarten. Bij het opstarten gaat er eerst een schermpje komen waar je wat dingen moet accepteren.
