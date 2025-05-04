@@ -32,3 +32,5 @@ Voor we verder gaan met de wiki mag je eerst Docker eens voor het eerst opstarte
 <p align="center"><img src="https://github.com/user-attachments/assets/19a403d3-e79c-4c72-86b7-c98072134f38" width="600"></p>  
 
 Zodra je dat hebt gedaan mag je gewoon inloggen via de gewenste methode (of eerst een account maken) en dan zijn we klaar om te gaan.
+
+## Basiscommando's ##  
