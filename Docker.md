@@ -28,4 +28,7 @@ Zodra de wizard klaar is met alles te installeren en unpacken is het eigenlijk k
 <img src="https://github.com/user-attachments/assets/9c38b920-c447-4155-a55a-a53db6eadfb3" width="400">
 </p>  
 
-Voor we verder gaan met de wiki mag je eerst Docker eens voor het eerst opstarten. Bij het opstarten gaat er eerst een schermpje komen waar je wat dingen moet accepteren.
+Voor we verder gaan met de wiki mag je eerst Docker eens voor het eerst opstarten. Bij het opstarten gaat er eerst een schermpje komen waar je wat dingen moet accepteren. Dit zijn dingen die niet echt iets met de normale gebruiker zijn. Het gaat er hier om dat grote bedrijven een speciale licensie moeten gebruiken in plaats van de standaard Docker. Dit mag je gewoon accepteren.
+<p align="center"><img src="https://github.com/user-attachments/assets/19a403d3-e79c-4c72-86b7-c98072134f38" width="600"></p>  
+
+Zodra je dat hebt gedaan mag je gewoon inloggen via de gewenste methode (of eerst een account maken) en dan zijn we klaar om te gaan.
