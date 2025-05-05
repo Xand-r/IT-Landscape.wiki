@@ -31,8 +31,17 @@ Zodra de wizard klaar is met alles te installeren en unpacken is het eigenlijk k
 Voor we verder gaan met de wiki mag je eerst Docker eens voor het eerst opstarten. Bij het opstarten gaat er eerst een schermpje komen waar je wat dingen moet accepteren. Dit zijn dingen die niet echt iets met de normale gebruiker zijn. Het gaat er hier om dat grote bedrijven een speciale licensie moeten gebruiken in plaats van de standaard Docker. Dit mag je gewoon accepteren.
 <p align="center"><img src="https://github.com/user-attachments/assets/19a403d3-e79c-4c72-86b7-c98072134f38" width="600"></p>  
 
-Zodra je dat hebt gedaan mag je gewoon inloggen via de gewenste methode (of eerst een account maken) en dan zijn we klaar om te gaan.
+Zodra je dat hebt gedaan mag je gewoon inloggen via de gewenste methode (of eerst een account maken) en dan zijn we klaar om verder te gaan met deze wiki.
 
 ## Basiscommando's ##  
 Voor het volgende deeltje gaan we een paar basiscommando's zien. Deze commando's gaan de basis leggen van Docker en zijn ook zo goed als de meest gebruikte commando's. Hierdoor gaan we later in de wiki niet meer moeten stoppen om bepaalde simpele commando's uit te leggen.  
-Ik ga alle commando's die ik hier ga tonen een kleine uitleg geven met dan ook een screenshot en een voorbeeld van een situatie waarin dit commando gebruikt zou worden.
+Ik ga alle commando's die ik hier ga tonen een kleine uitleg geven met dan ook een screenshot en een voorbeeld van een situatie waarin dit commando gebruikt zou worden.  
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/ae739000-9c41-4cba-9da3-0574d0a7e7bb" width="400"></p>
+Nog voor we verder gaan is het natuurlijk belangrijk dat het duidelijk is hoe we deze commando's moeten uitvoeren. Wel ten eerste moet docker desktop geinstalleerd zijn op je pc. Gelukkige hebben we dat in het vorige stukje al gezien. Als dat in orde is heb je juist nog toegang nodig tot een command prompt of een terminal. Dit is iets dat standaard op elke pc staat. De plaats waar we deze commando's gaan uitvoeren is CMD of Powershell. Welke je gebruikt maakt niet veel uit.  
+<br />
+<br />
+<br />
+<br />
+<br />
+
+* 
