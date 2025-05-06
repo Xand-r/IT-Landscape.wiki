@@ -7,7 +7,11 @@ Daarom is het belangrijk dat we deze wiki beginnen met een goeie basis te leggen
 ## Inleiding tot Docker ##  
 Voor we beginnen over de toepassingen en functies van docker gaan we eerst zien wat docker exact is. Docker is eigenlijk een programma dat gebruikt word bij het development proces. Het helpt ontwikkelaars om applicaties overal te bouwen, te delen, uit te voeren en te verifiëren zonder vervelende configuratie of beheer van de omgeving.  
   
-Voor Docker bestond waren er een aantal problemen die regelmatig voor kwamen binnen de omgeving van softwareontwikkeling. Mensen zaten bijvoorbeeld vaak met het probleem dat applicaties waar ze aan bezig waren werkte op hun machine maar niet op de server of andere machines. Om dit op te lossen zijn ze dan gebruik beginnen maken van Virtual Machines maar die waren zwaar en traag. In 2013 is dan Docker gepubliceerd door het bedrijf dotCloud dat zich later dan hernoemt heeft naar Docker Inc. Dit programma maakte gebruik van lightweight containers dat veel problemen binnen het software development oploste.
+Voor Docker bestond waren er een aantal problemen die regelmatig voor kwamen binnen de omgeving van softwareontwikkeling. Mensen zaten bijvoorbeeld vaak met het probleem dat applicaties waar ze aan bezig waren werkte op hun machine maar niet op de server of andere machines. Om dit op te lossen zijn ze dan gebruik beginnen maken van Virtual Machines maar die waren zwaar en traag. In 2013 is dan Docker gepubliceerd door het bedrijf dotCloud dat zich later dan hernoemt heeft naar Docker Inc. Dit programma maakte gebruik van lightweight containers dat veel problemen binnen het software development oploste.  
+
+De manier waarop docker tewerk gaat is uiteindelijk niet heel ingewikkeld. Docker start bij een dockerfile. Een dockerfile is eigenlijk een bestand dat je in je project aanmaakt waar een heel aantal instructies in staan van en voor Docker. Later gaan we hier een beetje dieper in.   
+Daarna gaat Docker aan de hand van jouw instucties/dockerfile een image aanmaken. Dit is een beetje de blauwdruk van je project binnen Docker.  
+Als laatste stap word dan aan de hand van die image/blauwdruk zo een lightweight container gemaakt. Dit is dan eigenlijk een running instantie van jouw eigen project.  
 
 ## Installatie-instructies ##  
 Om Docker te gebruik gaan we het natuurlijk moeten installeren. In dit segment gaan we stap voor stap over het installatie proces gaan aan de hand van wat screenshots om het duidelijk te maken.  
@@ -41,7 +45,8 @@ Nog voor we verder gaan is het natuurlijk belangrijk dat het duidelijk is hoe we
 <br />
 <br />
 <br />
-* docker --version:  
+
+* docker --version  <br />
 Dit is het meest basis commando dat er is. Dit commando toont aan op welke versie van docker je bezig bent. Dit kan handig zijn bij problemen met Docker.
 
 * 
