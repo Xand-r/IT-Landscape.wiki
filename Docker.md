@@ -51,6 +51,9 @@ Nog voor we verder gaan is het natuurlijk belangrijk dat het duidelijk is hoe we
 Dit is het meest basis commando dat er is. Dit commando toont aan op welke versie van docker je bezig bent. Dit kan handig zijn bij problemen met Docker.
 
 * docker build .  <br />
-Dit is het commando dat de dockerfile uit jouw project gaat omvormen tot een image. Het punt dat je ziet is de directory van je dockerfile. Dit betekend dat als je dockerfile in dezelfde folder zit als waarin je bezig bent dat een punt voldoende is. Anders ga je hier een pad moeten toevoegen naar je dockerfile.  
+Dit is het commando dat de dockerfile uit jouw project gaat omvormen tot een image. Het punt dat je ziet is de directory van je dockerfile. Dit betekend dat als je dockerfile in dezelfde folder zit als waarin je bezig bent dat een punt voldoende is. Anders ga je hier een pad moeten toevoegen naar je dockerfile.
+
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/ae739000-9c41-4cba-9da3-0574d0a7e7bb" width="400"></p>
+  
 Dit commando komt met een paar opties ofwel flags genoemt die je kan gebruiken. De meest gebruikte zijn:  
-docker build -t myproject . : de -t staat voor tag of naam. Hiermee geef je de image en naam die anders zonder de tag automatisch gegenereerd zou worden.
+**+docker build -t myproject .** : de -t staat voor tag of naam. Hiermee geef je de image en naam die anders zonder de tag automatisch gegenereerd zou worden.
