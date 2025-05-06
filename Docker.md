@@ -5,6 +5,7 @@ Daarom is het belangrijk dat we deze wiki beginnen met een goeie basis te leggen
 <p align="center"><img src="https://github.com/user-attachments/assets/37728de2-6725-4178-9a6e-6470d6abdd64" width="400"></p>
 
 ## Inleiding tot Docker ##  
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/dd0d40b2-0fa7-4b7f-8e7d-eae7a62d66b1" width="200"></p>
 Voor we beginnen over de toepassingen en functies van docker gaan we eerst zien wat docker exact is. Docker is eigenlijk een programma dat gebruikt word bij het development proces. Het helpt ontwikkelaars om applicaties overal te bouwen, te delen, uit te voeren en te verifiëren zonder vervelende configuratie of beheer van de omgeving.  
   
 Voor Docker bestond waren er een aantal problemen die regelmatig voor kwamen binnen de omgeving van softwareontwikkeling. Mensen zaten bijvoorbeeld vaak met het probleem dat applicaties waar ze aan bezig waren werkte op hun machine maar niet op de server of andere machines. Om dit op te lossen zijn ze dan gebruik beginnen maken van Virtual Machines maar die waren zwaar en traag. In 2013 is dan Docker gepubliceerd door het bedrijf dotCloud dat zich later dan hernoemt heeft naar Docker Inc. Dit programma maakte gebruik van lightweight containers dat veel problemen binnen het software development oploste.  
@@ -49,4 +50,7 @@ Nog voor we verder gaan is het natuurlijk belangrijk dat het duidelijk is hoe we
 * docker --version  <br />
 Dit is het meest basis commando dat er is. Dit commando toont aan op welke versie van docker je bezig bent. Dit kan handig zijn bij problemen met Docker.
 
-* 
+* docker build .  <br />
+Dit is het commando dat de dockerfile uit jouw project gaat omvormen tot een image. Het punt dat je ziet is de directory van je dockerfile. Dit betekend dat als je dockerfile in dezelfde folder zit als waarin je bezig bent dat een punt voldoende is. Anders ga je hier een pad moeten toevoegen naar je dockerfile.  
+Dit commando komt met een paar opties ofwel flags genoemt die je kan gebruiken. De meest gebruikte zijn:  
+docker build -t myproject . : de -t staat voor tag of naam. Hiermee geef je de image en naam die anders zonder de tag automatisch gegenereerd zou worden.
