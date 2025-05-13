@@ -59,4 +59,5 @@ Dit commando komt met een paar opties ofwel flags genoemt die je kan gebruiken. 
 Het commando "docker run" gaat een bestaande image genaamd _imagename_ gebruiken om een container te starten.<br />
 Meest gebruikte flags: <br /><br />
 **+docker run --name _imagename_** : de --name flag heeft het zelfde effect als de -t flag bij het vorige commando. Dit gaat een naam geven aan je container die anders willekeurig gegenereerd zou worden.<br /><br />
-**+docker run -d/--detach _imagename_** : 
+**+docker run -d/--detach _imagename_** : de -d of --detach flag gaat er voor zorgen dat je container die je wilt starten in de achtergrond gestart word. Dit betekend dat je terminal niet bezet blijft met alle info van de nieuw gestarte container.<br /><br />
+**+docker run --name _imagename_** :
