@@ -60,4 +60,10 @@ Het commando "docker run" gaat een bestaande image genaamd _imagename_ gebruiken
 Meest gebruikte flags: <br /><br />
 **+docker run --name _imagename_** : de --name flag heeft het zelfde effect als de -t flag bij het vorige commando. Dit gaat een naam geven aan je container die anders willekeurig gegenereerd zou worden.<br /><br />
 **+docker run -d/--detach _imagename_** : de -d of --detach flag gaat er voor zorgen dat je container die je wilt starten in de achtergrond gestart word. Dit betekend dat je terminal niet bezet blijft met alle info van de nieuw gestarte container.<br /><br />
-**+docker run --name _imagename_** :
+**+docker run -p 8080:80 _imagename_** : de -p flag geeft jou de optie om een port aan de nieuw gestarte container te binden. Dankzij deze port kan je dan via een browser communiceren met de container om dan zo je applicatie te bezichtigen.<br /><br />
+
+* docker ps <br />
+Het commando "docker ps" is ook een zeer simpel commando. Hiermee ga je eigenlijk kijken naar alle actieve containers. Je terminal gaat dan een lijst weergeven van alle containers die actief zijn. <br />
+Meest gebruikte flags: <br /><br />
+**+docker ps -a/--all** : De -a of --all flag zorgt ervoor dat je alle containers te zien krijgt en niet alleen de actieve containers.<br /><br />
+**+docker ps -q/--quiet** : De -q of --quiet flag zorgt ervoor dat alleen de id's van de containers getoont worden. Dit zou bijvoorbeeld handig zijn voor scripten.<br /><br />
