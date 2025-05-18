@@ -86,3 +86,4 @@ Meest gebruikte flags:<br /><br />
 **+`docker images -f/--filter`** : de -f of --filter tag is vrij vanzelfsprekend. Dankzij deze tag gaan we kunnen filteren op verschillende parameters zoals naam, datum, etc.
 <p align="center"><img src="https://github.com/user-attachments/assets/9e7597e6-c9be-4acb-8b1a-6a555ac62787" width="600"></p>
 
+## Dockerfile ##  
