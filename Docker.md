@@ -41,7 +41,6 @@ Zodra je dat hebt gedaan mag je gewoon inloggen via de gewenste methode (of eers
 ## Basiscommando's ##  
 Voor het volgende deeltje gaan we een paar basiscommando's zien. Deze commando's gaan de basis leggen van Docker en zijn ook zo goed als de meest gebruikte commando's. Hierdoor gaan we later in de wiki niet meer moeten stoppen om bepaalde simpele commando's uit te leggen.  
 Ik ga alle commando's die ik hier ga tonen een kleine uitleg geven met dan ook een screenshot en een voorbeeld van een situatie waarin dit commando gebruikt zou worden.  
-<p align="center"><img align="right" src="https://github.com/user-attachments/assets/ae739000-9c41-4cba-9da3-0574d0a7e7bb" width="400"></p>
 Nog voor we verder gaan is het natuurlijk belangrijk dat het duidelijk is hoe we deze commando's moeten uitvoeren. Wel ten eerste moet docker desktop geinstalleerd zijn op je pc. Gelukkige hebben we dat in het vorige stukje al gezien. Als dat in orde is heb je juist nog toegang nodig tot een command prompt of een terminal. Dit is iets dat standaard op elke pc staat. De plaats waar we deze commando's gaan uitvoeren is CMD of Powershell. Welke je gebruikt maakt niet veel uit.  
 <br />
 <br />
@@ -49,11 +48,13 @@ Nog voor we verder gaan is het natuurlijk belangrijk dat het duidelijk is hoe we
 
 * `docker --version`  <br />
 Dit is het meest basis commando dat er is. Dit commando toont aan op welke versie van docker je bezig bent. Dit kan handig zijn bij problemen met Docker.
+<p align="center"><img src="https://github.com/user-attachments/assets/d78f37b9-378f-4d0b-946e-4928bdc020a9" width="600"></p>
 
 * `docker build .`  <br />
 Dit is het commando dat de dockerfile uit jouw project gaat omvormen tot een image. Het punt dat je ziet is de directory van je dockerfile. Dit betekend dat als je dockerfile in dezelfde folder zit als waarin je bezig bent dat een punt voldoende is. Anders ga je hier een pad moeten toevoegen naar je dockerfile.<br />
 Dit commando komt met een paar opties ofwel flags genoemt die je kan gebruiken. De meest gebruikte zijn:  <br /><br />
 **+`docker build -t myproject .`** : de -t staat voor tag of naam. Hiermee geef je de image en naam die anders zonder de tag automatisch gegenereerd zou worden.<br />
+<p align="center"><img src="https://github.com/user-attachments/assets/b929214b-abd0-4a52-9717-9f654036fa5a" width="600"></p>
 
 * `docker run _imagename_` <br />
 Het commando "docker run" gaat een bestaande image genaamd _imagename_ gebruiken om een container te starten.<br />
@@ -61,15 +62,18 @@ Meest gebruikte flags: <br /><br />
 **+`docker run --name _imagename_`** : de --name flag heeft het zelfde effect als de -t flag bij het vorige commando. Dit gaat een naam geven aan je container die anders willekeurig gegenereerd zou worden.<br /><br />
 **+`docker run -d/--detach _imagename_`** : de -d of --detach flag gaat er voor zorgen dat je container die je wilt starten in de achtergrond gestart word. Dit betekend dat je terminal niet bezet blijft met alle info van de nieuw gestarte container.<br /><br />
 **+`docker run -p 8080:80 _imagename_`** : de -p flag geeft jou de optie om een port aan de nieuw gestarte container te binden. Dankzij deze port kan je dan via een browser communiceren met de container om dan zo je applicatie te bezichtigen.<br /><br />
+<p align="center"><img src="https://github.com/user-attachments/assets/056fab55-9771-484a-8a9a-1c46f8cfaf80" width="600"></p>
 
 * `docker stop` <br />
 Als je een container kan starten moet je deze natuurlijk ook kunnen stoppen. Daarvoor is het commando "docker stop" er. Dit is een zeer simpel en zelfsprekend commando. <br /><br />
+<p align="center"><img src="https://github.com/user-attachments/assets/7b1ddf0d-8c11-4733-8218-13c95a35dd7b" width="600"></p>
 
 * `docker ps` <br />
 Het commando "docker ps" is ook een zeer simpel commando. Hiermee ga je eigenlijk kijken naar alle actieve containers. Je terminal gaat dan een lijst weergeven van alle containers die actief zijn. <br />
 Meest gebruikte flags: <br /><br />
 **+`docker ps -a/--all`** : De -a of --all flag zorgt ervoor dat je alle containers te zien krijgt en niet alleen de actieve containers.<br /><br />
 **+`docker ps -q/--quiet`** : De -q of --quiet flag zorgt ervoor dat alleen de id's van de containers getoont worden. Dit zou bijvoorbeeld handig zijn voor scripten.<br /><br />
+<p align="center"><img src="https://github.com/user-attachments/assets/f80c5362-2f96-4f43-80e1-1b93641e712d" width="600"></p>
 
 * `docker images` <br />
 Het commando "docker images" gaat een overzicht geven van alle images die lokaal beschikbaar zijn. Standaard gaat dit informatie weergeven over de images zoals:<br />
@@ -80,4 +84,5 @@ Het commando "docker images" gaat een overzicht geven van alle images die lokaal
 Meest gebruikte flags:<br /><br />
 **+`docker images -q/--quiet`** : de -q of --quiet tag in deze context doet exact hetzelfde als bij het "docker ps" commando. Dit gaat er voor zorgen dat alleen de ID van de image getoont word.<br /><br />
 **+`docker images -f/--filter`** : de -f of --filter tag is vrij vanzelfsprekend. Dankzij deze tag gaan we kunnen filteren op verschillende parameters zoals naam, datum, etc.
+<p align="center"><img src="https://github.com/user-attachments/assets/9e7597e6-c9be-4acb-8b1a-6a555ac62787" width="600"></p>
 
