@@ -88,7 +88,7 @@ Meest gebruikte flags:<br /><br />
 
 ## Dockerfile ##  
 we weten nu hoe we met een container kunnen werken, hoe we een image bouwen uit een Dockerfile, etc. Maar wat is een Dockerfile nu precies. Een Dockerfile is een tekstbestand met een aantal instructies die Docker gebruikt om een Docker image te bouwen. Het definieert stap voor stap hoe een container moet worden opgebouwd.<br />
-Aan de hand van een voorbeeld gaan we nu door een dockerfile gaan. Ik ga elke lijn zo goed mogelijk uitleggen zodat je een wat dieper verstaan hebt van Dockerfiles.<br />
+Aan de hand van een voorbeeld gaan we nu door een dockerfile gaan. Ik ga elke lijn zo goed mogelijk uitleggen zodat je een wat dieper inzicht hebt van Dockerfiles.<br />
 Voorbeeld:<br />
 <p align="center"><img align="left" src="https://github.com/user-attachments/assets/69db81bd-da86-45b2-84b6-bb1670a846ab" width="450"></p>
 * `FROM node:18-alpine`: <br />
@@ -101,3 +101,10 @@ Hier gaan we nu alles binnen de lokale directory waar de dockerfile in staat kop
 Dit is een heel simpel voorbeeld van een dockerfile maar het is genoeg om een eigen container te kunnen opbouwen. Dockerfile is veel uitgebreider dan dit maar deze wiki gaat niet alleen over Docker dus dat is hier momenteel niet relevant.
 
 ## Docker Compose ##  
+Docker Compose is een tool die ontworpen is om toepassingen die uit meerdere containers bestaan eenvoudig te definiëren, configureren en op te starten. In plaats van meerdere docker run-commando’s te typen voor elke afzonderlijke container, kun je met Docker Compose een enkel configuratiebestand (docker-compose.yml) gebruiken.<br /><br />
+
+Hoe werkt dat nu exact? Docker Compose maakt gebruik van een bestand genaamd docker-compose.yml, waarin je beschrijft welke containers je applicatie nodig heeft, hoe ze moeten worden opgestart en hoe ze met elkaar communiceren.<br /><br />
+
+Aan de hand van een voorbeeld gaan we weer een dieper inzicht tonen op hoe zo een Docker Compose file nu werkt. Ik ga elke lijn dan ook weer zo goed mogelijk uit proberen te leggen.<br />
+Voorbeeld:<br />
+<p align="center"><img align="left" src="https://github.com/user-attachments/assets/72d67627-ba16-44c3-a657-210a35449767)" width="450"></p>
