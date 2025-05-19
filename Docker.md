@@ -111,7 +111,7 @@ Voorbeeld:<br />
 * services: <br />
 Hiermee start je de definitie van alle services/containers die samen je applicatie vormen. In ons geval hebben we dus 2 containers (web en redis).<br /><br />
 * build: . : <br />
-In het geval van deze container gaan we zeggen dat het geen image moet gebruiken/downloaden maar dat hij er zelf een moet maken. Dit is waar de "build" voor staat. In dit geval zeggen we dan ook dat hij gewoon de dockerfile moet gebruiken uit de directory waar onze Docker Compose in staat.<br /><br />
+In het geval van deze container gaan we zeggen dat het geen image moet gebruiken/downloaden maar dat hij er zelf een moet maken. Dit is waar de "build" voor staat. In dit geval zeggen we dan ook dat hij gewoon de dockerfile moet gebruiken uit de directory waar onze Docker Compose in staat.<br /><br /><br /><br />
 * ports: : <br />
 Hier geef je poortkoppelingen op: welke poort op je host machine moet gekoppeld worden aan welke poort binnen de container. Dit is hetzelfde concept als in de dockerfile. Via deze ports ga je kunnen communiceren met je containers.<br /><br />
 * image: "redis:alpine": <br />
