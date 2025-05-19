@@ -87,3 +87,8 @@ Meest gebruikte flags:<br /><br />
 <p align="center"><img src="https://github.com/user-attachments/assets/9e7597e6-c9be-4acb-8b1a-6a555ac62787" width="600"></p>
 
 ## Dockerfile ##  
+we weten nu hoe we met een container kunnen werken, hoe we een image bouwen uit een Dockerfile, etc. Maar wat is een Dockerfile nu precies. Een Dockerfile is een tekstbestand met een aantal instructies die Docker gebruikt om een Docker image te bouwen. Het definieert stap voor stap hoe een container moet worden opgebouwd.<br />
+Aan de hand van een voorbeeld gaan we nu door een dockerfile gaan. Ik ga elke lijn zo goed mogelijk uitleggen zodat je een wat dieper verstaan hebt van Dockerfiles.<br />
+Voorbeeld:<br />
+<p align="center"><img align="left" src="https://github.com/user-attachments/assets/3d787a11-c9e6-45a9-bd82-4ed52d87e5d0" width="600"></p>
+* `FROM node:18-alpine`: <br />
