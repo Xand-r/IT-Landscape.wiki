@@ -91,11 +91,11 @@ we weten nu hoe we met een container kunnen werken, hoe we een image bouwen uit 
 Aan de hand van een voorbeeld gaan we nu door een dockerfile gaan. Ik ga elke lijn zo goed mogelijk uitleggen zodat je een wat dieper inzicht hebt van Dockerfiles.<br />
 Voorbeeld:<br />
 <p align="center"><img align="left" src="https://github.com/user-attachments/assets/69db81bd-da86-45b2-84b6-bb1670a846ab" width="450"></p>
-* `FROM node:18-alpine`: <br />
+*FROM node:18-alpine : <br />
 Deze regel specificeert de basis image waarop de container wordt gebouwd. In dit geval gebruiken we node:18-alpine. Dit is een lichte versie van nodejs. Deze basis images kan je online ook terug vinden.<br /><br />
-* `WORKDIR /app`: <br />
+*WORKDIR /app : <br />
 Deze regel is vrij vanzelfsprekend. Het stelt de werkdirectory in binnen de container op /app. Alle volgende stappen van de Dockerfile worden ook dan in deze directory gedaan. Moest deze nog niet bestaan maakt Docker deze ook aan. <br /><br />
-* `COPY . .`: <br />
+*COPY . . : <br />
 Hier gaan we nu alles binnen de lokale directory waar de dockerfile in staat kopieren naar die werkdirectory /app.<br /><br />
 
 Dit is een heel simpel voorbeeld van een dockerfile maar het is genoeg om een eigen container te kunnen opbouwen. Dockerfile is veel uitgebreider dan dit maar deze wiki gaat niet alleen over Docker dus dat is hier momenteel niet relevant.
@@ -107,4 +107,12 @@ Hoe werkt dat nu exact? Docker Compose maakt gebruik van een bestand genaamd doc
 
 Aan de hand van een voorbeeld gaan we weer een dieper inzicht tonen op hoe zo een Docker Compose file nu werkt. Ik ga elke lijn dan ook weer zo goed mogelijk uit proberen te leggen.<br />
 Voorbeeld:<br />
-<p align="center"><img align="left" src="https://github.com/user-attachments/assets/72d67627-ba16-44c3-a657-210a35449767)" width="450"></p>
+<p align="center"><img align="left" src="https://github.com/user-attachments/assets/40120a9e-8c6e-45a7-9008-42ad854082f4" width="450"></p>
+* services: <br />
+Hiermee start je de definitie van alle services/containers die samen je applicatie vormen. In ons geval hebben we dus 2 containers (web en redis).<br /><br />
+* build: . : <br />
+In het geval van deze container gaan we zeggen dat het geen image moet gebruiken/downloaden maar dat hij er zelf een moet maken. Dit is waar de "build" voor staat. In dit geval zeggen we dan ook dat hij gewoon de dockerfile moet gebruiken uit de directory waar onze Docker Compose in staat.<br /><br />
+* ports: : <br />
+Hier geef je poortkoppelingen op: welke poort op je host machine moet gekoppeld worden aan welke poort binnen de container. Dit is hetzelfde concept als in de dockerfile. Via deze ports ga je kunnen communiceren met je containers.<br /><br />
+* image: "redis:alpine": <br />
+Voor de 2de service/container moet Docker Compose een image van Redis downloaden van Docker Hub. 
