@@ -115,4 +115,5 @@ In het geval van deze container gaan we zeggen dat het geen image moet gebruiken
 * ports: : <br />
 Hier geef je poortkoppelingen op: welke poort op je host machine moet gekoppeld worden aan welke poort binnen de container. Dit is hetzelfde concept als in de dockerfile. Via deze ports ga je kunnen communiceren met je containers.<br /><br />
 * image: "redis:alpine": <br />
-Voor de 2de service/container moet Docker Compose een image van Redis downloaden van Docker Hub. 
+Voor de 2de service/container moet Docker Compose een image van Redis downloaden van Docker Hub. <br /><br />
+Ook hier hebben we weer gebruik gemaakt van een zeer simpel voorbeeld van Docker Compose. Docker Compose is capable tot veel meer dan hetgene dat hier getoont is. Aan de andere hand hebben we nu een goed verstaan van Docker Compose om het zelf te kunnen gebruiken.
