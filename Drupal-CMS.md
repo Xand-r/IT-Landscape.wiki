@@ -8,3 +8,5 @@ Een paar belangrijke features van Drupal:<br />
 * Thema’s: De look & feel van de site kan volledig aangepast worden met thema’s.
 * Community: Een grote community van ontwikkelaars ondersteunt en onderhoudt Drupal.<br /><br />
 
+De reden dat ik voor Drupal gekozen heb boven andere CMS'en is wegens mijn ervaring met Wordpress. Een paar jaar geleden heb ik voor school moeten werken met Wordpress en dit was namelijk niet mijn meest aangename ervaring met een CMS. Hierdoor was het de keuze tussen Drupal en Joomla wat eigenlijk een beetje een willekeurige keuze was. 
+
