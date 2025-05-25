@@ -87,7 +87,8 @@ Meest gebruikte flags:<br /><br />
 <p align="center"><img src="https://github.com/user-attachments/assets/9e7597e6-c9be-4acb-8b1a-6a555ac62787" width="600"></p>
 
 ## Dockerfile ##  
-we weten nu hoe we met een container kunnen werken, hoe we een image bouwen uit een Dockerfile, etc. Maar wat is een Dockerfile nu precies. Een Dockerfile is een tekstbestand met een aantal instructies die Docker gebruikt om een Docker image te bouwen. Het definieert stap voor stap hoe een container moet worden opgebouwd.<br />
+We weten nu hoe we met een container kunnen werken, hoe we een image bouwen uit een Dockerfile, etc. Maar wat is een Dockerfile nu precies. Een Dockerfile is een tekstbestand met een aantal instructies die Docker gebruikt om een Docker image te bouwen. Het definieert stap voor stap hoe een container moet worden opgebouwd.<br />
+Voor we bij het voorbeeld komen wil ik even laten weten dat het programma dat gebruikt word om het voorbeeld te tonen Visual Studio Code (VSCode) is. Dit is een CLI ofwel een programma om code te schrijven. Zoals bij het Docker build commando is het hier belangrijk dat de commando worden uitgevoert in de juiste directories. Hiervoor is VSCode ook zeer handig. Door binnen VSCode op een folder rechter muisknop te klikken kan je een terminal openen binnen die geselecteerde folder. Hierdoor word het veel makkelijker om commando's uit te voeren op de juiste locaties.
 Aan de hand van een voorbeeld gaan we nu door een dockerfile gaan. Ik ga elke lijn zo goed mogelijk uitleggen zodat je een wat dieper inzicht hebt van Dockerfiles.<br />
 Voorbeeld:<br />
 <p align="center"><img align="left" src="https://github.com/user-attachments/assets/69db81bd-da86-45b2-84b6-bb1670a846ab" width="450"></p>
@@ -105,6 +106,7 @@ Docker Compose is een tool die ontworpen is om toepassingen die uit meerdere con
 
 Hoe werkt dat nu exact? Docker Compose maakt gebruik van een bestand genaamd docker-compose.yml, waarin je beschrijft welke containers je applicatie nodig heeft, hoe ze moeten worden opgestart en hoe ze met elkaar communiceren.<br /><br />
 
+Ook hier is het belangrijk dat we in de juiste directory werken. Zoals bij Dockerfile gaan we hier ook gebruik maken van VSCode.  
 Aan de hand van een voorbeeld gaan we weer een dieper inzicht tonen op hoe zo een Docker Compose file nu werkt. Ik ga elke lijn dan ook weer zo goed mogelijk uit proberen te leggen.<br />
 Voorbeeld:<br />
 <p align="center"><img align="left" src="https://github.com/user-attachments/assets/40120a9e-8c6e-45a7-9008-42ad854082f4" width="450"></p>
@@ -116,4 +118,5 @@ In het geval van deze container gaan we zeggen dat het geen image moet gebruiken
 Hier geef je poortkoppelingen op: welke poort op je host machine moet gekoppeld worden aan welke poort binnen de container. Dit is hetzelfde concept als in de dockerfile. Via deze ports ga je kunnen communiceren met je containers.<br /><br />
 * image: "redis:alpine": <br />
 Voor de 2de service/container moet Docker Compose een image van Redis downloaden van Docker Hub. <br /><br />
+Zodra je Docker Compose file dan klaar is kan je binnen de directory waar dit bestand staat dan het commando `docker compose up` uitvoeren en dan worden alle containers gemaakt en gestart zoals gewenst.
 Ook hier hebben we weer gebruik gemaakt van een zeer simpel voorbeeld van Docker Compose. Docker Compose is capable tot veel meer dan hetgene dat hier getoont is. Aan de andere hand hebben we nu een goed verstaan van Docker Compose om het zelf te kunnen gebruiken.
