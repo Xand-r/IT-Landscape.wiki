@@ -64,4 +64,7 @@ Nu is Drupal eigenlijk klaar. Als u niet te veel veranderd heeft aan de Docker C
 Bij stap 4 is het belangrijk dat u wat dingen juist zet. Het begint met de database name. Als u goed gekeken heeft kon u zien dat we deze ook in onze docker compose hebben gedefineerd. Als u deze zelf niet veranderd heeft zou dit nogsteed `drupal` moeten zijn.<br />
 Bij de database username is het dan weer anders. Hier mag u gewoon `root` gebruiken. Deze naam is niet eerder gedefineerd.<br />
 Dan als laatst is het nog belangrijk dat u als host `db` gebruikt. Anders kan het zijn dat u tegen problemen loopt.<br />
-Voor de rest mag u in stap 4 overal afblijven. Normaal zou deze pagina er dan ongeveer zoals de screenshot uit moeten zien. Als dit klopt kan u dan verder gaan met de setup.
+Voor de rest mag u in stap 4 overal afblijven. Normaal zou deze pagina er dan ongeveer zoals de screenshot uit moeten zien.<br /><br />
+
+Als dat gedaan is bent u klaar. U zou dan terecht moeten komen op een gelijkaardig scherm als hieronder. Dit betekend dat we dan klaar zijn om een site te beginnen bouwen. 
+<p align="center"><img src="https://github.com/user-attachments/assets/c4579706-93af-446a-ad5b-2e19c03fc1ed" width="600"></p>
