@@ -9,6 +9,6 @@ Waar gaat het hier exact over gaan? Hieronder kan je een kleine inhoudstafel zie
  -Docker Compose 
    
 * **CMS Drupal**  
- -Inleiding tot Drupal
- -Opstart instructies
- -Bouwen van pagina
+ -Inleiding tot Drupal  
+ -Opstart instructies  
+ -Bouwen van pagina  
