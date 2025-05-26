@@ -1,5 +1,5 @@
 ## Inleiding MongoDB ##  
-<p align="center"><img align="right" src="https://github.com/user-attachments/assets/f705953a-2fab-4669-8fc0-cb03334676ec" width="100"></p>
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/f705953a-2fab-4669-8fc0-cb03334676ec" width="150"></p>
 MongoDB is een open-source NoSQL database die gegevens opslaat in document-georiënteerde structuren in plaats van tabellen en rijen, zoals bij relationele databases (bijvoorbeeld MySQL of SQL Server). In dit hoofdstuk gaan we dan ook gebruik maken van MongoDB aan de hand van Docker zodat we op deze manier ook zelf een DB kunnen maken.
   
 Dit maakt het mogelijk om gegevens op een hiërarchische manier te structureren, wat handig is bij object-georiënteerde programmeerstijlen en moderne webapplicaties. NoSQL databases onderscheiden zich op een aantal belangrijke vlakken van traditionele sql databases:
