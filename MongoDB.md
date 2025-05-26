@@ -3,6 +3,7 @@
 MongoDB is een open-source NoSQL database die gegevens opslaat in document-georiënteerde structuren in plaats van tabellen en rijen, zoals bij relationele databases (bijvoorbeeld MySQL of SQL Server). In dit hoofdstuk gaan we dan ook gebruik maken van MongoDB aan de hand van Docker zodat we op deze manier ook zelf een DB kunnen maken.
 <br /><br />
 Dit maakt het mogelijk om gegevens op een hiërarchische manier te structureren, wat handig is bij object-georiënteerde programmeerstijlen en moderne webapplicaties. NoSQL databases onderscheiden zich op een aantal belangrijke vlakken van traditionele sql databases:
+
 * **Hoge prestaties:** Dankzij document-gebaseerde opslag is MongoDB heel efficiënt bij het verwerken van veel gegevens, dit zie je vooral bij lees en schrijfbewerkingen.  
 * **Flexibel schema:** Er is geen vast datamodel nodig. Documenten in een collectie kunnen verschillende velden hebben. Ideaal voor toepassingen met snel veranderende data of onvoorspelbare data.  
 * **JSON/BSON-gebaseerd:** Werkt heel goed samen met webtechnologieën zoals JavaScript en frameworks zoals Node.js aangezien er in deze talen ook gebruik word gemaakt van JSON.  
