@@ -7,3 +7,7 @@ Waar gaat het hier exact over gaan? Hieronder kan je een kleine inhoudstafel zie
  -Basiscommando's  
  -Dockerfile  
  -Docker Compose  
+* **CMS Drupal**  
+ -Inleiding tot Drupal
+ -Opstart instructies
+ -Bouwen van pagina
