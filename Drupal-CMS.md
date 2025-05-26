@@ -82,3 +82,4 @@ Zoals ik eerder zei was ik van plan om een kleine info pagina over mezelf te mak
 <img src="https://github.com/user-attachments/assets/f7937288-cb74-45be-9fa3-b99abdd86122" width="425">
 <img src="https://github.com/user-attachments/assets/5691bceb-cb66-4b7a-b016-d478eb4d8eae" width="425">
 </p>
+Dat was het voor deze korte Drupal guide. Nu weten we hoe we aan de hand van een CMS een simpele site kunnen bouwen.
