@@ -68,3 +68,10 @@ Voor de rest mag u in stap 4 overal afblijven. Normaal zou deze pagina er dan on
 
 Als dat gedaan is bent u klaar. U zou dan terecht moeten komen op een gelijkaardig scherm als hieronder. Dit betekend dat we dan klaar zijn om een site te beginnen bouwen. 
 <p align="center"><img src="https://github.com/user-attachments/assets/c4579706-93af-446a-ad5b-2e19c03fc1ed" width="600"></p>
+
+## Bouwen van pagina ##  
+Nu we klaar zijn met de installatie kunnen we een simpele pagina gaan maken. Ik ga dit demonstreren door een simpele pagina over mezelf te maken om mijzelf wat voor te stellen. Startend vanuit waar we geeindigd zijn in het vorige deeltje.<br /><br />
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/ab194bb2-19d0-45ff-94ff-621b87c3a997" width="600"></p>
+We beginnen met bovenaan de pagina op de `Content` knop te drukken. <br />
+Dit gaat ons leiden naar een pagina waar we eigenlijk al onze content, oftewel websites etc, centraal kunnen beheren.<br /><br />
+Op deze pagina zou je dan redelijk hoog een grote blauwe knop moeten zien dat zegt `+ add content`. Hier maar je op drukken waarna je dan `basic page` mag selecteren.
