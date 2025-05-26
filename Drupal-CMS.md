@@ -77,9 +77,9 @@ Dit gaat ons leiden naar een pagina waar we eigenlijk al onze content, oftewel w
 Op deze pagina zou je dan redelijk hoog een grote blauwe knop moeten zien dat zegt `+ add content`. Hier maar je op drukken waarna je dan `basic page` mag selecteren.
 <p align="center"><img align="left" src="https://github.com/user-attachments/assets/717649ca-9a27-483b-818f-3e71f79c1140" width="500"></p>
 Nu kom je op de pagina waar je de geselecteerde, of nieuwe in dit geval, gaat bouwen. Wij hebben nu een basic page geselecteerd om het simpel te houden. Bovenaan kan je een titel geven aan de website en onderaan is dan het content vak. Hier zet je wat je wilt tonen op je website. Dit vak werkt een beetje zoals een Word bestand. Hier zet je tekst, foto's, links, etc om je site te bouwen.<br /><br /><br />
-Zoals ik eerder zei was ik van plan om een kleine info pagina over mezelf te maken. Deze kan je hier onder zowel in de editor als buiten de editor zien. Ik heb hiervoor juist een foto en simpele tekst gebruikt om mijn pagina op te maken om aan te tonen dat het niet moeilijk is om zo een simpele pagina te maken. 
+Zoals ik eerder zei was ik van plan om een kleine info pagina over mezelf te maken. Deze kan je hier onder zowel in de editor als buiten de editor zien. Ik heb hiervoor juist een foto en simpele tekst gebruikt om mijn pagina op te maken om aan te tonen dat het niet moeilijk is om zo een simpele pagina te maken. <br />
 <p align="center">
 <img src="https://github.com/user-attachments/assets/f7937288-cb74-45be-9fa3-b99abdd86122" width="425">
 <img src="https://github.com/user-attachments/assets/5691bceb-cb66-4b7a-b016-d478eb4d8eae" width="425">
-</p>
+</p><br />
 Dat was het voor deze korte Drupal guide. Nu weten we hoe we aan de hand van een CMS een simpele site kunnen bouwen.
