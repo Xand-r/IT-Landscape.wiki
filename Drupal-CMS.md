@@ -75,3 +75,5 @@ Nu we klaar zijn met de installatie kunnen we een simpele pagina gaan maken. Ik 
 We beginnen met bovenaan de pagina op de `Content` knop te drukken. <br />
 Dit gaat ons leiden naar een pagina waar we eigenlijk al onze content, oftewel websites etc, centraal kunnen beheren.<br /><br />
 Op deze pagina zou je dan redelijk hoog een grote blauwe knop moeten zien dat zegt `+ add content`. Hier maar je op drukken waarna je dan `basic page` mag selecteren.
+<p align="center"><img align="left" src="https://github.com/user-attachments/assets/717649ca-9a27-483b-818f-3e71f79c1140" width="500"></p>
+Nu kom je op de pagina waar je de geselecteerde, of nieuwe in dit geval, gaat bouwen. Wij hebben nu een basic page geselecteerd om het simpel te houden. Bovenaan kan je een titel geven aan de website en onderaan is dan het content vak. Hier zet je wat je wilt tonen op je website. Dit vak werkt een beetje zoals een Word bestand. Hier zet je tekst, foto's, links, etc om je site te bouwen.
