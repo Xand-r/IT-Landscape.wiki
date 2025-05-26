@@ -60,8 +60,8 @@ Nu is alles klaar om te gaan en kan u het `docker-compose.yml` bestand uitvoeren
 <p align="center"><img src="https://github.com/user-attachments/assets/1dcd6f51-2c66-4c9e-ba12-cfee0cd630684" width="450"></p>
 5. **Volg de setup**
 <p align="center"><img align="right" src="https://github.com/user-attachments/assets/634d12ec-d57b-4fba-b804-91d46e4962f2" width="450"></p>
-Nu is Drupal eigenlijk klaar. Als u niet te veel veranderd heeft aan de Docker Compose file kan u surfen naar http://localhost:8080. Hier kan u dan uw website vinden maar Drupal zelf vraagt nog voor wat dingen om de website af te maken. Dit proces is grotendeels eigen keuzen dus u mag hier rustig door gaan tot u aan stap 4 komt.<br />
-Bij stap 4 is het belangrijk dat u wat dingen juist zet. Het begint met de database name. Als u goed gekeken heeft kon u zien dat we deze ook in onze docker compose hebben gedefineerd. Als u deze zelf niet veranderd heeft zou dit nogsteed `drupal` moeten zijn.<br />
+Nu is Drupal eigenlijk klaar. Als u niet te veel veranderd heeft aan de Docker Compose file kan u surfen naar http://localhost:8080. Hier kan u dan uw website vinden maar Drupal zelf vraagt nog voor wat dingen om de website af te maken. Dit proces is grotendeels eigen keuzen dus u mag hier rustig door gaan tot u aan stap 4 komt.<br /><br />
+Bij stap 4 is het belangrijk dat u wat dingen juist zet. Het begint met de database name. Als u goed gekeken heeft kon u zien dat we deze ook in onze docker compose hebben gedefineerd. Als u deze zelf niet veranderd heeft zou dit nogsteed `drupal` moeten zijn.<br /><br />
 Bij de database username is het dan weer anders. Hier mag u gewoon `root` gebruiken. Deze naam is niet eerder gedefineerd.<br />
 Dan als laatst is het nog belangrijk dat u als host `db` gebruikt. Anders kan het zijn dat u tegen problemen loopt.<br />
 Voor de rest mag u in stap 4 overal afblijven. Normaal zou deze pagina er dan ongeveer zoals de screenshot uit moeten zien.<br /><br />
