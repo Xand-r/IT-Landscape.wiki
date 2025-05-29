@@ -67,7 +67,7 @@ Hoe gaan we nu met deze applicatie onze database beheren?<br />
 
 1. **Nieuwe connectie:**  
 Ongeveer in het midden van het scherm zou er een knop moeten staan dat zegt "Add new connection". Deze mag je selecteren om zo naar de volgende pagina te gaan.
-
+<br /><br /><br />
 <p align="center"><img align="right" src="https://github.com/user-attachments/assets/a82135d1-25eb-4a38-9089-5a042c3fc7cc" width="350"></p>
 
 2. **Connectie configureren:**
