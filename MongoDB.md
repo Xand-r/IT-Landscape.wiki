@@ -77,3 +77,5 @@ Als je de username en het wachtwoord niet heb aangepast in de Compose file kan j
 3. **Save & Connect:**
 Nu kan je op "Save & Connect" drukken en is je connectie klaar. Via deze applicatie kan je nu je nieuwe database beheren hoe je wilt.
 <p align="center"><img src="https://github.com/user-attachments/assets/eeb483a8-7505-423b-9096-43a6a9f6f046" width="700"></p>
+
+## Beheren van MongoDB ## 
