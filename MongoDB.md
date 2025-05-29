@@ -15,3 +15,12 @@ Dat is nu allemaal handig en leuk al die voordelen van een nosql database of Mon
 * **Big Data en Machine Learning:** Opslag van ongestructureerde data zoals sensoren, tekst of social media feeds.
 
 ## Installatie MongoDB ##  
+Voor we beginnen met de installatie van MongoDB is er eerst nog een vereiste dat in orde moet zijn. Deze is exact hetzelfde als die bij Drupal. We gaan ook hier terug gebruik maken van een Docker Compose om de database te installeren dus moet je Docker geinstalleerd hebben. Aangezien je tot hier bent geraakt ga ik er terug van uit dat je dit al gedaan hebt.<br /><br />
+
+1. **project directory:**<br />
+Om te beginnen mag je weer ergens een nieuw mapje aanmaken waarin je de db wilt bijhouden. 
+2. **docker-compose.yml:**<br />
+Nu mag je weer je compose file aanmaken. Deze hoort `docker-compose.yml` te noemen. Deze mag je daarna dan openen in een teksteditor (VSCode is aangeraden).
+3. **copier de code:**<br />
+Zodra je het bestand ergens open hebt staan mag je de volgende code daarin plakken:
+```
