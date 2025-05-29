@@ -58,6 +58,18 @@ Nu is je database klaar en zou hij aan het werken moeten zijn. Dit kunnen we sne
 
 <p align="center"><img align="left" src="https://github.com/user-attachments/assets/e633e695-6fff-41ed-8a45-f5a7b8a814d9" width="100"></p>
 
-Nu dat we onze database container hebben is de database klaar maar hoe gaan we daar nu mee te werk? Voor we onze database echt kunnen beheren gaan we eerst nog een beheersoftware moeten downloaden waarom we dan gaan verbinden met onze database en zo het beheren. <br />
-De software dat we nog moeten downloaden is MongoDB Compass. Deze applicatie is dus ook gemaakt door de makers van MongoDB. Om deze software te installeren mag je naar [deze link](https://www.mongodb.com/try/download/compass) gaan en onder de sectie genaamd "MongoDB Compass Download (GUI)" mag je de juiste instellingen selecteren voor jouw systeem en op download klikken.<br />
-Zodra dat gedaan is mag je de installen helemaal uitvoeren op de standaard instellingen tot de applicatie zichzelf opstart.
+Nu dat we onze database container hebben is de database klaar maar hoe gaan we daar nu mee te werk? Voor we onze database echt kunnen beheren gaan we eerst nog een beheersoftware moeten downloaden waarom we dan gaan verbinden met onze database en zo het beheren.<br />
+De software dat we nog moeten downloaden is MongoDB Compass. Deze applicatie is dus ook gemaakt door de makers van MongoDB. Om deze software te installeren mag je naar [deze link](https://www.mongodb.com/try/download/compass) gaan en onder de sectie genaamd "MongoDB Compass Download (GUI)" mag je de juiste instellingen selecteren voor jouw systeem en op download klikken. Zodra dat gedaan is mag je de installen helemaal uitvoeren op de standaard instellingen tot de applicatie zichzelf opstart.<br /><br />
+
+Hoe gaan we nu met deze applicatie onze database beheren?<br />
+
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/dfa5ebea-6496-49aa-9e65-021feb177bf8" width="250"></p>
+
+1. **Nieuwe connectie:**  
+Ongeveer in het midden van het scherm zou er een knop moeten staan dat zegt "Add new connection". Deze mag je selecteren om zo naar de volgende pagina te gaan.
+
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/a82135d1-25eb-4a38-9089-5a042c3fc7cc" width="250"></p>
+
+2. **Connectie configureren:**
+Zodra je op de connectie pagina zit is het vrij simpel. We de database in onze Compose zo geconfigureert dat we de port niet moeten aanpassen. Het enige dat nu aangevuld moet worden is de username en het wachtwoord. De URI dat er nu staat is incompleet en moeten we bijvullen. Deze moet er als volgend uit zien: `mongodb://root:password@localhost:27017` .<br />
+Als je de username en het wachtwoord niet heb aangepast in de Compose file kan je gewoon deze URI kopieren en plakken. Als je aanpassingen hebt gemaakt moet je "root" vervangen met je eigen username en "password" door je eigen wachtwoord.
