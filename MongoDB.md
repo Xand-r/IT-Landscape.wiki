@@ -24,3 +24,23 @@ Nu mag je weer je compose file aanmaken. Deze hoort `docker-compose.yml` te noem
 3. **copier de code:**<br />
 Zodra je het bestand ergens open hebt staan mag je de volgende code daarin plakken:
 ```
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: root
+      MONGO_INITDB_ROOT_PASSWORD: password
+    volumes:
+      - mongo-data:/data/db
+      - mongo-config:/data/configdb
+
+volumes:
+  mongo-data:
+    driver: local
+  mongo-config:
+    driver: local
+```
