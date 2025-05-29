@@ -73,3 +73,7 @@ Ongeveer in het midden van het scherm zou er een knop moeten staan dat zegt "Add
 2. **Connectie configureren:**
 Zodra je op de connectie pagina zit is het vrij simpel. We de database in onze Compose zo geconfigureert dat we de port niet moeten aanpassen. Het enige dat nu aangevuld moet worden is de username en het wachtwoord. De URI dat er nu staat is incompleet en moeten we bijvullen. Deze moet er als volgend uit zien: `mongodb://root:password@localhost:27017` .<br />
 Als je de username en het wachtwoord niet heb aangepast in de Compose file kan je gewoon deze URI kopieren en plakken. Als je aanpassingen hebt gemaakt moet je "root" vervangen met je eigen username en "password" door je eigen wachtwoord.
+
+3. **Save & Connect:**
+Nu kan je op "Save & Connect" drukken en is je connectie klaar. Via deze applicatie kan je nu je nieuwe database beheren hoe je wilt.
+<p align="center"><img src="https://github.com/user-attachments/assets/eeb483a8-7505-423b-9096-43a6a9f6f046" width="350"></p>
