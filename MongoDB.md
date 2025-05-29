@@ -63,12 +63,12 @@ De software dat we nog moeten downloaden is MongoDB Compass. Deze applicatie is 
 
 Hoe gaan we nu met deze applicatie onze database beheren?<br />
 
-<p align="center"><img align="right" src="https://github.com/user-attachments/assets/dfa5ebea-6496-49aa-9e65-021feb177bf8" width="250"></p>
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/dfa5ebea-6496-49aa-9e65-021feb177bf8" width="350"></p>
 
 1. **Nieuwe connectie:**  
 Ongeveer in het midden van het scherm zou er een knop moeten staan dat zegt "Add new connection". Deze mag je selecteren om zo naar de volgende pagina te gaan.
 
-<p align="center"><img align="right" src="https://github.com/user-attachments/assets/a82135d1-25eb-4a38-9089-5a042c3fc7cc" width="250"></p>
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/a82135d1-25eb-4a38-9089-5a042c3fc7cc" width="350"></p>
 
 2. **Connectie configureren:**
 Zodra je op de connectie pagina zit is het vrij simpel. We de database in onze Compose zo geconfigureert dat we de port niet moeten aanpassen. Het enige dat nu aangevuld moet worden is de username en het wachtwoord. De URI dat er nu staat is incompleet en moeten we bijvullen. Deze moet er als volgend uit zien: `mongodb://root:password@localhost:27017` .<br />
