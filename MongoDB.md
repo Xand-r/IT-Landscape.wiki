@@ -18,9 +18,11 @@ Dat is nu allemaal handig en leuk al die voordelen van een nosql database of Mon
 Voor we beginnen met de installatie van MongoDB is er eerst nog een vereiste dat in orde moet zijn. Deze is exact hetzelfde als die bij Drupal. We gaan ook hier terug gebruik maken van een Docker Compose om de database te installeren dus moet je Docker geinstalleerd hebben. Aangezien je tot hier bent geraakt ga ik er terug van uit dat je dit al gedaan hebt.<br /><br />
 
 1. **project directory:**<br />
-Om te beginnen mag je weer ergens een nieuw mapje aanmaken waarin je de db wilt bijhouden. 
+Om te beginnen mag je weer ergens een nieuw mapje aanmaken waarin je de db wilt bijhouden.<br /><br />
+
 2. **docker-compose.yml:**<br />
-Nu mag je weer je compose file aanmaken. Deze hoort `docker-compose.yml` te noemen. Deze mag je daarna dan openen in een teksteditor (VSCode is aangeraden).
+Nu mag je weer je compose file aanmaken. Deze hoort `docker-compose.yml` te noemen. Deze mag je daarna dan openen in een teksteditor (VSCode is aangeraden).<br /><br />
+
 3. **copier de code:**<br />
 Zodra je het bestand ergens open hebt staan mag je de volgende code daarin plakken:
 ```
@@ -44,3 +46,12 @@ volumes:
   mongo-config:
     driver: local
 ```
+Wat er in deze code staat is opzich niet belangrijk. Het enige wat je moet weten is dat je username en password hier in staan. Je kan deze veranderen als je van plan deze database serieus te gebruiken. Als je dit aan het doen bent om te testen kan je de username en password zo laten voor de gemakkelijkheid.<br /><br />
+
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/61302f70-46ef-4068-83a7-3a2a8042cfec" width="400"></p>
+
+4. **Compose bestand uitvoeren:**<br />
+Zodra je tevreden bent met je username en password kan je het bestand gaan uitvoeren. Dit doe je door een terminal binnen de folder te openen waar het bestand in zit. Dit gaat zeer makkelijk met VSCode door de folder links in je bestanden te selecteren met rechter muistoets en op "open in integrated terminal" te klikken. Hier voer je dan het commando `docker-compose up -d` uit.<br /><br />
+
+5. **Testen:**<br />
+Nu is je database klaar en zou hij aan het werken moeten zijn. Dit kunnen we snel doen door in dezelfde terminal het commando `docker ps` uit te voeren. Hier zou dan je container tussen moeten komen te staan.<br /><br />
