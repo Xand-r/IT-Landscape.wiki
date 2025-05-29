@@ -55,3 +55,8 @@ Zodra je tevreden bent met je username en password kan je het bestand gaan uitvo
 
 5. **Testen:**<br />
 Nu is je database klaar en zou hij aan het werken moeten zijn. Dit kunnen we snel doen door in dezelfde terminal het commando `docker ps` uit te voeren. Hier zou dan je container tussen moeten komen te staan.<br /><br />
+
+<p align="center"><img align="left" src="https://github.com/user-attachments/assets/e633e695-6fff-41ed-8a45-f5a7b8a814d9" width="150"></p>
+Nu dat we onze database container hebben is de database klaar maar hoe gaan we daar nu mee te werk? Voor we onze database echt kunnen beheren gaan we eerst nog een beheersoftware moeten downloaden waarom we dan gaan verbinden met onze database en zo het beheren. <br />
+De software dat we nog moeten downloaden is MongoDB Compass. Deze applicatie is dus ook gemaakt door de makers van MongoDB. Om deze software te installeren mag je naar [deze link](https://www.mongodb.com/try/download/compass) gaan en onder de sectie genaamd "MongoDB Compass Download (GUI)" mag je de juiste instellingen selecteren voor jouw systeem en op download klikken.<br />
+Zodra dat gedaan is mag je de installen helemaal uitvoeren op de standaard instellingen tot de applicatie zichzelf opstart.
