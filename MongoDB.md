@@ -79,3 +79,11 @@ Nu kan je op "Save & Connect" drukken en is je connectie klaar. Via deze applica
 <p align="center"><img src="https://github.com/user-attachments/assets/eeb483a8-7505-423b-9096-43a6a9f6f046" width="700"></p>
 
 ## Beheren van MongoDB ## 
+In dit stukje gaan we het nog snel hebben over een paar puntjes in verband met het beheer van onze database. Dit gaat gaan over dingen zoals backups maken maar ook de schaalbaarheid van de database.<br /><br />
+
+Het kan altijd wel gebeuren dat je een foutje maakt of een iets grotere fout maakt bij het gebruiken van een database. Dit kan heel lastig zijn maar als je een back-up hebt staan van de database is dit geen probleem. Daarom gaan we nu zien hoe we een back-up kunnen maken binnen MongoDB Compass en ook hoe we die back-up dan ook terugzetten.<br /><br />
+
+**Back-up maken:**<br />
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/6b3c1731-6f82-4273-873e-d04890ff4b64" width="400"></p>
+Beide de back-up maken en terugzetten is simpeler dan je zou denken. Om te beginnen gaan we natuurlijk naar MongoDB Compass gaan. Hier kan je aan de linker kant een database selecteren waarna je op de dataset mag klikken die je wilt backuppen. Zodra je dat gedaan hebt is het zo simpel als op de "EXPORT DATA" knop te klikken. Hierna klik je op "Export the full collection" waarna er een venster open zal gaan.<br />
+Hier krijg je de keuze hoe je je data wilt opslagen. In ons geval gaan we deze data alleen gebruiken om het bij te houden en eventueel terug te importeren in MongoDB. Daarom is het hier best om voor JSON te gaan. Nu mag je op export klikken om het proces te finaliseren. 
