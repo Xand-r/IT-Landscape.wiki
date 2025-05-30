@@ -86,4 +86,12 @@ Het kan altijd wel gebeuren dat je een foutje maakt of een iets grotere fout maa
 **Back-up maken:**<br />
 <p align="center"><img align="right" src="https://github.com/user-attachments/assets/6b3c1731-6f82-4273-873e-d04890ff4b64" width="400"></p>
 Beide de back-up maken en terugzetten is simpeler dan je zou denken. Om te beginnen gaan we natuurlijk naar MongoDB Compass gaan. Hier kan je aan de linker kant een database selecteren waarna je op de dataset mag klikken die je wilt backuppen. Zodra je dat gedaan hebt is het zo simpel als op de "EXPORT DATA" knop te klikken. Hierna klik je op "Export the full collection" waarna er een venster open zal gaan.<br />
-Hier krijg je de keuze hoe je je data wilt opslagen. In ons geval gaan we deze data alleen gebruiken om het bij te houden en eventueel terug te importeren in MongoDB. Daarom is het hier best om voor JSON te gaan. Nu mag je op export klikken om het proces te finaliseren. 
+Hier krijg je de keuze hoe je je data wilt opslagen. In ons geval gaan we deze data alleen gebruiken om het bij te houden en eventueel terug te importeren in MongoDB. Daarom is het hier best om voor JSON te gaan. Nu mag je op export klikken om het proces te finaliseren. <br /><br />
+
+Het is belangrijk dat je het bestand dat hieruit gekomen is goed bewaard aangezien dit je back-up is. Als je dit bestand verliest en er gaan iets mis in de database heb je niets meer om terug op te komen.<br /><br />
+
+**Database terugzetten:**<br />
+<p align="center"><img align="right" src="https://github.com/user-attachments/assets/979fb5b8-a41f-4450-9cdb-de26b54a4303" width="400"></p>
+Het proces van het terug zetten van de database naar de back-up is bijna exact hetzelfde als de back-up maken. Het enige verschil is dat we een spacie naar links gaan in het begin. Opnieuw beginnen we met het selecteren van een databank en een collectie die we willen terug zetten, maar deze keer gaan we op "ADD DATA" drukken. Hier selecteren we dan de bovenste optie "Import JSON or CSV file". Afhangend of je bij het maken van de back-up CSV of JSON hebt geselecteerd ga je nu dezelfde optie kiezen. Nu ga je het bestand moeten selecteren vanop uw systeem waarna we dan al klaar zijn.<br /><br />
+
+Hier is het ook heel belangrijk dat we de juiste collectie selecteren voor we data gaan importeren. Alle data dat vooraf in deze collectie zat zal namelijk overschreven worden door de import van data.
