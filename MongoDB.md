@@ -79,7 +79,7 @@ Nu kan je op "Save & Connect" drukken en is je connectie klaar. Via deze applica
 <p align="center"><img src="https://github.com/user-attachments/assets/eeb483a8-7505-423b-9096-43a6a9f6f046" width="700"></p>
 
 ## Beheren van MongoDB ## 
-In dit stukje gaan we het nog snel hebben over een paar puntjes in verband met het beheer van onze database. Dit gaat gaan over dingen zoals backups maken maar ook de schaalbaarheid van de database.<br /><br />
+In dit stukje gaan we het nog snel hebben over een paar puntjes in verband met het beheer van onze database. Dit gaat gaan over dingen zoals backups maken.<br /><br />
 
 Het kan altijd wel gebeuren dat je een foutje maakt of een iets grotere fout maakt bij het gebruiken van een database. Dit kan heel lastig zijn maar als je een back-up hebt staan van de database is dit geen probleem. Daarom gaan we nu zien hoe we een back-up kunnen maken binnen MongoDB Compass en ook hoe we die back-up dan ook terugzetten.<br /><br />
 
