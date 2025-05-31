@@ -18,4 +18,5 @@ Aangezien dit een redelijk proces is gaan we dit opdelen in een aantal stukjes z
 Voor dit hoofdstuk gaan we er van uit dat jullie een beetje bekend staan met Github, maar om toch zeker te zijn dat iedereen op de zelfde pagina staat ga ik nog snel over het proces gaan om tot een eigen Github repository te komen.<br />
 Hiervoor heb je natuurlijk wel een project nodig. Als voorbeeld kan je wel een kleine html pagina gebruiken of gelijkaardig.<br />
 
-Om te beginnen is het belangrijk dat je een Github account hebt. Als je deze hebt is het zo simpel als een nieuwe repository aan te maken op jouw account.
+Om te beginnen is het belangrijk dat je een Github account hebt. Als je deze hebt is het zo simpel als een nieuwe repository aan te maken op jouw account.<br />
+Navigeer nu naar je nieuw gemaakt repository. Hier ga je onder de "code" tab rechts een groene knop zien dat ook "code" zegt. Hier mag je op klikken waarna je de url gaat copieren onder de https sectie. Deze link ga je nodig hebben om je project op de repository te krijgen.
