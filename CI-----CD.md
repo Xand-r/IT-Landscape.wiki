@@ -10,7 +10,7 @@ Het gebruiken van CI / CD heeft meerdere voordelen. Een aantal van deze voordele
 * **Snellere releases:** Nieuwe features of fixes kunnen sneller live.
 * **Meer vertrouwen in code:** Door automatische checks hoef je je minder zorgen te maken dat er iets fout gaat.  
 
-## Inleiding tot CI / CD ##  
+## Opzetten CI / CD Pipeline ##  
 Hoe kunnen wij nu in onze context gebruik gaan maken van CI / CD. Wij gaan dit aan de hand van github doen. Github heeft namelijk een functie genaamd Github Actions. Hiermee gaan wij wat automatisatie kunnen toepassen op onze projecten.<br />
 Aangezien dit een redelijk proces is gaan we dit opdelen in een aantal stukjes zodat alles overzichtelijk kan blijven.
 
@@ -21,4 +21,14 @@ Hiervoor heb je natuurlijk wel een project nodig. Als voorbeeld kan je wel een k
 Om te beginnen is het belangrijk dat je een Github account hebt. Als je deze hebt is het zo simpel als een nieuwe repository aan te maken op jouw account.<br />
 Navigeer nu naar je nieuw gemaakt repository. Hier ga je onder de "code" tab rechts een groene knop zien dat ook "code" zegt. Hier mag je op klikken waarna je de url gaat copieren onder de https sectie. Deze link ga je nodig hebben om je project op de repository te krijgen.<br />
 
-Nu mag je met de link in je clipboard naar de locatie gaan waar je je project wilt bijhouden. In deze map gaan we github een nieuwe folder laten aanmaken die verbonden is met je github repo online. Zodra je een folder gevonden hebt mag je het commando `git clone --repository link--` uitvoeren binnen deze folder (hier raad ik persoon Git Bash voor aan) met dan de link die je eerder gecopierd hebt. 
+Nu mag je met de link in je clipboard naar de locatie gaan waar je je project wilt bijhouden. In deze map gaan we github een nieuwe folder laten aanmaken die verbonden is met je github repo online. Zodra je een folder gevonden hebt mag je het commando `git clone --repository link--` uitvoeren binnen deze folder (hier raad ik persoon Git Bash voor aan) met dan de link die je eerder gekopierd hebt. Zodra het commando klaar is met uitvoeren ga je hier een nieuwe folder te zien krijgen met dezelfde naam als je Github repository.<br />
+
+Om nu je project in de repo te krijgen moet je gewoon alle bestanden van je project kopieren naar de nieuwe github folder. Binnen die folder open je dan weer je command prompt en ga je 3 commando's uitvoeren:
+
+* `git add .`
+* `git commit -m "project init"`
+* `git push`
+
+Zodra dat allemaal klaar is zou je nu online naar je repository moeten kunnen gaan en daar al je bestanden van je project kunnen zien.
+
+### 
