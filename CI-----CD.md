@@ -19,4 +19,6 @@ Voor dit hoofdstuk gaan we er van uit dat jullie een beetje bekend staan met Git
 Hiervoor heb je natuurlijk wel een project nodig. Als voorbeeld kan je wel een kleine html pagina gebruiken of gelijkaardig.<br />
 
 Om te beginnen is het belangrijk dat je een Github account hebt. Als je deze hebt is het zo simpel als een nieuwe repository aan te maken op jouw account.<br />
-Navigeer nu naar je nieuw gemaakt repository. Hier ga je onder de "code" tab rechts een groene knop zien dat ook "code" zegt. Hier mag je op klikken waarna je de url gaat copieren onder de https sectie. Deze link ga je nodig hebben om je project op de repository te krijgen.
+Navigeer nu naar je nieuw gemaakt repository. Hier ga je onder de "code" tab rechts een groene knop zien dat ook "code" zegt. Hier mag je op klikken waarna je de url gaat copieren onder de https sectie. Deze link ga je nodig hebben om je project op de repository te krijgen.<br />
+
+Nu mag je met de link in je clipboard naar de locatie gaan waar je je project wilt bijhouden. In deze map gaan we github een nieuwe folder laten aanmaken die verbonden is met je github repo online. Zodra je een folder gevonden hebt mag je het commando `git clone --repository link--` uitvoeren binnen deze folder (hier raad ik persoon Git Bash voor aan) met dan de link die je eerder gecopierd hebt. 
