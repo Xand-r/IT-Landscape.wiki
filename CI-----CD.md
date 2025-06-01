@@ -73,7 +73,8 @@ jobs:
 
 In dit bestand is het zeer belangrijk dat je overal waar mijn Github username "xand-r" staat je eigen username zet. Nog een zeer balangrijk punt is dat dit in kleine letter moet (zelfs als jouw username "SuperMan" zou zijn)!  
 
-4. **pushen:** Als dat allemaal gedaan is zijn we eigenlijk klaar! Momenteel is onze docker-compose zo geschreven dat hij elke keer bij een push, hij een nieuwe image gaat maken om zo deze direct te kunnen gebruiken voor de volgende keer.<br />
+### Pushen ### 
+Als dat allemaal gedaan is zijn we eigenlijk klaar! Momenteel is onze docker-compose zo geschreven dat hij elke keer bij een push, hij een nieuwe image gaat maken om zo deze direct te kunnen gebruiken voor de volgende keer.<br />
 Nu mag je weer de volgende 3 commando's een per een uitvoeren binnen je project folder, in dezelfde map waar je dockerfile en project bestanden steken:<br />
 * `git add .`  
 * `git commit -m "addon pipeline"`  
