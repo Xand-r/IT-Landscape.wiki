@@ -80,3 +80,4 @@ Nu mag je weer de volgende 3 commando's een per een uitvoeren binnen je project 
 * `git push`  
 
 Zodra dat gebeurt is kan je online naar je repository gaan waar je dan onder de "code" tab naast de naam van de laatste commit een vinkje zou moeten zien. Dit betekend dat je compose file of je action succesvol een nieuwe image gemaakt heeft. Dit kan je ook zien aan de hand van de nieuw aangemaakte package rechts op je repository.
+<p align="center"><img src="https://github.com/user-attachments/assets/ce3a13d7-5171-4833-a5c3-73a47e50aa9a" width="700"></p>
