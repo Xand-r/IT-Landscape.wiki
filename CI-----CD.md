@@ -32,4 +32,49 @@ Om nu je project in de repo te krijgen moet je gewoon alle bestanden van je proj
 Zodra dat allemaal klaar is zou je nu online naar je repository moeten kunnen gaan en daar al je bestanden van je project kunnen zien.
 
 ### docker-compose aanmaken ###  
-Nu dat je project op Github staat kunnen we beginnen met het maken van de pipeline aan de hand van Docker en Github Actions.
+Nu dat je project op Github staat kunnen we beginnen met het maken van de pipeline aan de hand van Docker en Github Actions, maar eerst beginnen we met een nieuwe compose bestand te maken. Ondertussen hebben we wel al een paar keer met compose gewerkt dus dit zou geen probleem meer mogen zijn.<br />
+1. **dockerfile:** Voor we beginnen met ons Compose bestand aan te maken is het belangrijk dat je een dockerfile hebt voor je project. Ons Compose bestand gaat gebruik maken van het bestaand dockerfile binnen het project om telkens een nieuwe image te maken. Zonder dockerfile gaat dit dus allemaal niet werken.<br /><br />
+2. **.github/workflows directory:** Binnen het mapje waar je project in staat (wat nu sinds de vorige stap gesynchroniseerd is met Github) gaan we nu een nieuwe folder aanmaken genaamd ".github" waarin we nog een folder gaan maken genaamd "workflows". Dit gaat de locatie zijn waar we onze nieuwe docker-compose bestand gaan steken.  <br /><br />
+3. **nieuw docker-compose.yml bestand:** In onze nieuwe folder mag je nu een nieuwe "docker-compose.yml" bestand aanmaken en deze mag je dan openen met je gewenste IDE/Tekst Editor (VSCode aangeraden).<br />
+In onze nieuwe compose bestand kopieer je de volgende code:
+```
+name: build and push Docker image
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout repository
+        uses: actions/checkout@v2
+
+      - name: set lowercase username
+        id: vars
+        run: echo "username=${GITHUB_ACTOR,,}" >> $GITHUB_OUTPUT
+
+      - name: log in to GitHub Container Registry
+        uses: docker/login-action@v2
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: build the Docker image
+        run: docker build -t ghcr.io/xand-r/my-docker-app:latest .
+
+      - name: push the Docker image
+        run: docker push ghcr.io/xand-r/my-docker-app:latest
+```
+
+In dit bestand is het zeer belangrijk dat je overal waar mijn Github username "xand-r" staat je eigen username zet. Nog een zeer balangrijk punt is dat dit in kleine letter moet (zelfs als jouw username "SuperMan" zou zijn)!  
+4. **pushen:** Als dat allemaal gedaan is zijn we eigenlijk klaar! Momenteel is onze docker-compose zo geschreven dat hij elke keer bij een push, hij een nieuwe image gaat maken om zo deze direct te kunnen gebruiken voor de volgende keer.<br />
+Nu mag je weer de volgende 3 commando's een per een uitvoeren binnen je project folder, in dezelfde map waar je dockerfile en project bestanden steken:<br />
+* `git add .`  
+* `git commit -m "addon pipeline"`  
+* `git push`  
+Zodra dat gebeurt is kan je online naar je repository gaan waar je dan onder de "code" tab naast de naam van de laatste commit een vinkje zou moeten zien. Dit betekend dat je compose file of je action succesvol een nieuwe image gemaakt heeft. Dit kan je ook zien aan de hand van de nieuw aangemaakte package rechts op je repository.
