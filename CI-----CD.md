@@ -31,4 +31,5 @@ Om nu je project in de repo te krijgen moet je gewoon alle bestanden van je proj
 
 Zodra dat allemaal klaar is zou je nu online naar je repository moeten kunnen gaan en daar al je bestanden van je project kunnen zien.
 
-### 
+### docker-compose aanmaken ###  
+Nu dat je project op Github staat kunnen we beginnen met het maken van de pipeline aan de hand van Docker en Github Actions.
