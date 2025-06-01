@@ -17,3 +17,7 @@ Waar gaat het hier exact over gaan? Hieronder kan je een kleine inhoudstafel zie
  -Inleiding MongoDB  
  -Installatie MongoDB  
  -Beheren van MongoDB  
+  
+* **CI / CD**  
+ -Inleiding CI / CD  
+ -Opzetten CI / CD Pipeline  
